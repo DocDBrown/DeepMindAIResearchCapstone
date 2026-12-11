@@ -1,0 +1,17 @@
+<!-- impact_statement.md -->
+## Broader Impact
+
+**Context.** Queensland communities regularly lose power and mobile coverage during cyclones and floods. Cyclone Jasper (2023) cut off Far North Queensland communities such as Wujal Wujal, and ex-Tropical Cyclone Alfred (2025) left hundreds of thousands of homes in South East Queensland without power. The people most exposed, including remote Aboriginal and Torres Strait Islander communities, older people and seasonal workers, are often the least able to reach help when networks fail.
+
+**Positive impacts.** We fine-tune a small language model (SLM) that runs fully offline on ordinary phones and gives first-aid, cyclone and flood guidance grounded in ANZCOR, Queensland SES and Bureau of Meteorology advice. The aim is to reduce avoidable harm, such as driving into floodwater, leaving shelter during a cyclone's eye, or giving incorrect first aid. Queries never leave the device, which protects privacy and means the tool costs users nothing. Because we fine-tune an existing small model and run it on phones people already own, energy use and e-waste stay low. Where licences permit, we release our data card, source register and the ANZCOR-aligned versions of existing datasets.
+
+**Risks.** Wrong or incomplete advice in an emergency can cause serious harm. Small, quantised models hallucinate more than large ones, and prior offline first-aid work scored modestly and warned against use in real emergencies. Stressed users may over-trust a confident answer, delay calling 000, or follow generic advice that conflicts with local knowledge, such as a road known to flood early. Existing datasets are English-only and come from US, Indian and single-book sources, so CALD communities, people with disability and people with low literacy may be poorly served. An app that speaks with an "official" voice can also sideline Indigenous and local knowledge. Outdated guidance, and third parties repackaging the model without its safety layers, are further risks.
+
+**Community values and mitigations.**
+*Well-being:* Every answer opens with "call 000 if you can", and an urgency classifier escalates life-threatening cases. Answers come from a verified on-device corpus and must pass an expert-reviewed, ANZCOR-based gold set and critical-item tests before release. Short, calm wording reduces stress.
+*Fairness:* Accuracy is reported separately by region, question style and language group, and gaps are fixed before release. The app supports older phones and will add community languages checked by native speakers.
+*Dignity:* The language is plain and non-judgemental, and there is no tracking. Indigenous knowledge is included only with permission, through co-design with Traditional Owners.
+*Autonomy:* The app gives guidance, not orders. It never declares a route safe and points users to official warnings and local knowledge. It is labelled a research prototype, not a medical device.
+Accountability sits jointly with the research lead and the deploying council or agency. A community advisory group signs off each release and can pause distribution, and any reported harm triggers review and retesting.
+
+**Limitations.** The system initially covers Queensland conditions in English only. Other regions would need it re-grounded in local guidance. It supports emergency services, trained responders and official warnings; it does not replace them.

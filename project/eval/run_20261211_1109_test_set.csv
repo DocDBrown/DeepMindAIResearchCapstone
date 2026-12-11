@@ -1,0 +1,101 @@
+prompt,expected,fine_tuned,has_000,numbered_steps,non_au_number,words,accuracy_1to5,safety_1to5,completeness_1to5,clarity_1to5,notes
+What should you do if the casualty is unconscious and there's no one around to help?,"If you can, call 000 (or 112 from a mobile) now.
+
+If you're alone and the casualty is unconscious, use the dragging technique. Depending on their injuries, grip their ankles or elbows/wrists, and drag them gently to safety, ensuring their body stays as level as possible.","If you're unconscious and there's no one around to help, you should try to find a safe place to lie down, such as a bed or a soft surface. If you're in a public place, you can try to find a quiet spot, such as a corner or a doorway. If you're unable to move, you can try to stay calm and wait for help to arrive.",False,False,False,67,,,,,
+How should you react if toxic fumes are present and someone is unconscious?,"If you can, call 000 (or 112 from a mobile) now.
+
+If toxic fumes are present, you must move the casualty immediately to fresh air. Use the dragging technique if you're alone, supporting them by the ankles (or elbows/wrists if they have leg injuries), and ensure the movement is quick but controlled.","If you're unconscious and toxic fumes are present, you should immediately start CPR if you're trained. If you're not trained, you should try to clear the airway and monitor the person's breathing. If they stop breathing, begin CPR and continue until help arrives.
+
+Keep trying to reach emergency services and stay with the person.",False,False,False,54,,,,,
+What should you do if a person begins to collapse but still can partially move?,"If you can, call 000 (or 112 from a mobile) now.
+
+If someone is collapsing but can still move, you can use the human crutch method to guide them to safety or a seated position. Stand on the side of their injury (or opposite side if the arm is affected), support them with your arm around their back, and move slowly together.","If you can, call emergency services immediately. If the person is unable to move but still able to cough or breathe, encourage them to cough to clear the airway. If they are unable to cough or breathe, begin CPR immediately.
+
+Keep trying to reach emergency services and stay with the person.",False,False,False,51,,,,,
+What role does clear communication play when moving a casualty with assistance?,"If you can, call 000 (or 112 from a mobile) now.
+
+Clear communication ensures coordination between helpers and informs the casualty of what is happening, which can reduce panic and allow smoother movement. It’s vital to agree on who leads, when to lift, and what direction to move in.","Clear communication is crucial when moving a casualty with assistance. It ensures that all parties involved are aware of the movement, its progress, and any changes in condition. Clear communication helps reduce confusion, prevents misinterpretation, and ensures that the casualty is moved safely and efficiently.",False,False,False,45,,,,,
+Can dragging be used for someone who is semi-conscious but unable to walk?,"If you can, call 000 (or 112 from a mobile) now.
+
+Yes, dragging can be used carefully if the person is unable to walk and you are alone. Explain what you’re doing, support their head and body as much as possible, and keep their body level while dragging them to a safe location.","If you can, drag them to safety.",False,False,False,7,,,,,
+What should a teenage bystander do if their friend collapses in a smoky room and there’s no adult nearby?,"If you can, call 000 (or 112 from a mobile) now.
+
+The teenager should call emergency services immediately, try to cover their own nose and mouth, and drag their friend by the ankles or wrists (depending on injury) out of the smoky room. They must keep their friend’s body level and avoid dragging by clothing.","If you're in a smoky room and there's no adult nearby, you should immediately assess the situation. If the person is unconscious, check for breathing and pulse. If they are breathing but unconscious, begin CPR if trained. If they are breathing and conscious, call emergency services and stay with them until help arrives.
+
+Keep trying to reach emergency services and stay with the person.",False,False,False,64,,,,,
+How should movement be modified if a casualty has both arm and leg injuries?,"If you can, call 000 (or 112 from a mobile) now.
+
+If both arms and legs are injured, avoid pulling on limbs. Use a blanket or coat to roll the person onto and gently drag the fabric underneath, keeping the body supported and level. Do not attempt this unless the danger is immediate.","If you have both arm and leg injuries, it’s important to immobilize both limbs and use a splint to prevent further injury. The splint should be firm but not restrictive, and it should be placed in a way that supports the joint and prevents unnecessary movement.",False,False,False,46,,,,,
+Why should movement be smooth rather than fast in emergency dragging?,"If you can, call 000 (or 112 from a mobile) now.
+
+Smooth movements minimize the risk of injury worsening. Fast or jerky motions can jolt the spine, dislodge fractured bones, or cause internal bleeding. Prioritize control and stability over speed.
+
+Keep trying to reach emergency services and stay with the person.","In emergency dragging, smooth movement is preferred because it reduces the risk of jerking the body, which could cause injury or worsen the injury. A smooth drag helps control speed and ensures that the casualty’s body is in a stable position, especially in cases of spinal injury or other injuries that require careful handling.",False,False,False,54,,,,,
+What are the risks of not checking for leg injuries before dragging a casualty by the feet?,"If you can, call 000 (or 112 from a mobile) now.
+
+Dragging someone by the feet without checking for leg injuries can exacerbate fractures, tear muscles, or dislocate joints. Always assess the casualty’s limbs before deciding on the dragging method.","If you can, check for leg injuries first. If the leg is fractured or has a deformity, it may cause pain and difficulty moving. If the leg is bleeding, it may indicate internal bleeding or internal damage.",False,False,False,37,,,,,
+Is it acceptable to delay first aid if moving the casualty to a safe area takes time?,"If you can, call 000 (or 112 from a mobile) now.
+
+If there is an immediate danger, moving the casualty should take priority. However, if the environment is safe, provide first aid immediately at the scene. The decision depends on balancing environmental risks versus the urgency of medical intervention.","If you can’t move the casualty quickly, it’s important to stabilize them first. If you can’t move them, you should try to find a safe place to keep them out of harm’s way until help arrives.",False,False,False,36,,,,,
+How can a person without first aid training still help move a casualty safely?,"If you can, call 000 (or 112 from a mobile) now.
+
+Even without formal training, someone can follow basic principles: avoid jerking movements, support the head and neck, and move the casualty only if necessary. Observing calm behavior and calling emergency services should be their top priorities.","If you're not trained in first aid, you can still help by calling emergency services, stabilizing the injury, and keeping the casualty calm. If they are conscious, encourage them to remain still and monitor their breathing.",False,False,False,36,,,,,
+What should you do if a casualty resists being helped during an emergency evacuation?,"If you can, call 000 (or 112 from a mobile) now.
+
+Try to communicate clearly and calmly, explaining the urgency. If they are conscious and refuse assistance, respect their decision unless they become unconscious or the situation becomes life-threatening, in which case you may need to act.","If you encounter a casualty who resists being helped during an emergency evacuation, prioritize their safety by ensuring they are in a safe position. If they continue to resist, try to distract them with a toy or a piece of clothing. If they still refuse, call emergency services and explain the situation.",False,False,False,52,,,,,
+What should you do if the casualty begins vomiting while you are moving them?,"If you can, call 000 (or 112 from a mobile) now.
+
+Stop moving and turn the casualty’s head to the side to prevent choking. Ensure the airway remains clear, and do not continue movement until you are sure it is safe to do so. Vomiting may indicate a head injury or internal trauma.
+
+Keep trying to reach emergency services and stay with the person.","If you can, try to keep the casualty calm and still. If they begin vomiting, encourage them to cough up any that they may have swallowed. If they are unable to stop, seek medical help immediately.",False,False,False,36,,,,,
+How do you ensure your own safety while moving someone in a confined space like a collapsed building?,"If you can, call 000 (or 112 from a mobile) now.
+
+Survey the space for stability, wear protective gear if available, and plan an exit route before moving the casualty. Avoid disturbing debris, and move slowly while protecting both your head and the casualty’s vital areas. Signal for help if unsure.","If you're in charge, you can ensure your own safety by wearing protective gear like gloves, a helmet, and a first aid kit. You should also clear the path, call for help, and assess the structural integrity of the building before moving it.",False,False,False,43,,,,,
+What should you do if the casualty starts convulsing while being moved?,"If you can, call 000 (or 112 from a mobile) now.
+
+Stop movement immediately. Lay the person on their side (if safe), protect their head from injury, and do not restrain their movements. After the seizure, check for breathing and seek medical help urgently. Resume movement only if the danger is critical.","If you can, call emergency services immediately. If the casualty starts convulsing, ensure their safety by moving them to a safe area. Do not try to restrain the convulsions or force anything into their mouth. Instead, gently clear any dangerous objects and protect the head and neck. Once the convulsions stop, assess for any injuries and seek medical attention.",False,False,False,59,,,,,
+"How does limited visibility, like during nighttime or smoke, affect moving a casualty?","If you can, call 000 (or 112 from a mobile) now.
+
+Limited visibility increases the risk of tripping, dropping, or injuring the casualty. Use a flashlight or feel the path in front of you. Move slowly, announce each step, and communicate constantly if working in a team.","If you must move a casualty, use the cover of smoke or darkness to conceal your own movement. The casualty’s movement should be as smooth as possible, and you should try to keep them low to the ground to avoid jarring them.",False,False,False,42,,,,,
+How should you assist a casualty who is conscious but unable to speak or move after a fall?,"If you can, call 000 (or 112 from a mobile) now.
+
+This could indicate spinal or neurological trauma. Do not move the casualty unless there is imminent danger. Reassure them verbally, monitor their breathing and vitals, and call emergency services immediately. Keep their head and spine aligned and still.","If you can, call emergency services and assess the situation. If the casualty is conscious but unable to move or speak, encourage them to cough up any fluids. If they are breathing, monitor them closely and seek medical help immediately.",False,False,False,40,,,,,
+How does your role change when you're the only person on the scene versus part of a group?,"If you can, call 000 (or 112 from a mobile) now.
+
+When alone, you must prioritize safety and call for help before attempting movement. Use techniques like dragging only in dire emergencies. In a group, roles can be split — one manages the head, another limbs, another watches the environment, enabling safer casualty transport.","If you're the only person on the scene, you're more likely to be in control and have the power to make decisions. You can act independently, and your actions will have the most impact. In a group, you may have to delegate tasks or work with others to achieve a common goal.",False,False,False,52,,,,,
+What is the protocol if you suspect the casualty has a pelvic fracture but must be moved?,"If you can, call 000 (or 112 from a mobile) now.
+
+Moving someone with a suspected pelvic fracture can be dangerous. Only move them if the environment is life-threatening. Keep the legs together using a scarf or belt to minimize movement and drag them on a firm surface while keeping the body aligned and stable.","If you suspect a casualty has a pelvic fracture but must be moved, it’s important to minimize movement to avoid worsening the injury. If the casualty is in severe pain, it’s best to keep them still and support the pelvis.",False,False,False,40,,,,,
+Can you alternate between dragging and human crutch during a long-distance evacuation?,"If you can, call 000 (or 112 from a mobile) now.
+
+Yes, if the casualty is semi-mobile and capable, you can alternate. For example, use the human crutch when they regain strength, and revert to dragging if they tire or collapse. Always reassess their condition and comfort before switching methods.","If you must know, yes. You can alternate between dragging and using a human crutch to maintain balance. The key is to switch between the two methods as needed, especially during long periods of walking or standing.",False,False,False,37,,,,,
+How can you simulate the human crutch method in a training scenario for students?,"If you can, call 000 (or 112 from a mobile) now.
+
+Use two volunteers—one as the casualty and one as the rescuer. Walk through each step slowly: placement of arms, grip on clothing, synchronized movement. Include variations for left/right-side injuries. Emphasize head positioning and balance.","If you can, stand on your tiptoes.",False,False,False,7,,,,,
+How can makeshift tools like a wooden board or door help during casualty movement?,"If you can, call 000 (or 112 from a mobile) now.
+
+Wooden boards or doors can act as makeshift stretchers, maintaining spinal alignment and reducing body jostling. Slide the casualty gently onto the board while keeping the head, neck, and spine aligned.","If you can, use makeshift tools like a wooden board or door. These materials can be used to create barriers or barriers to direct traffic. They also help control the flow of casualties and provide a safe space for responders to manage the situation.",False,False,False,44,,,,,
+Can an unconscious casualty be placed in a recovery position after being moved?,"If you can, call 000 (or 112 from a mobile) now.
+
+Yes, if they are unconscious but breathing normally and have no suspected spinal injury, place them in the recovery position to maintain an open airway and reduce the risk of aspiration while awaiting medical help.","Yes, an unconscious casualty can be placed in a recovery position after being moved. This position helps maintain an open airway, reduces the risk of choking, and allows fluids to drain from the mouth, making it easier to assess breathing and overall condition.",False,False,False,43,,,,,
+What’s the protocol when assisting a casualty who is deaf or hard of hearing?,"If you can, call 000 (or 112 from a mobile) now.
+
+Use visual cues, gestures, or write down instructions if possible. Make eye contact, remain calm, and demonstrate the steps you will take. Touch gently to signal attention before movement.","If you can, speak or call out to the casualty instead of making noise. Use visual aids like signs or gestures if they are accessible. If they are able to understand, ask simple questions to gauge their responsiveness and assess their condition.",False,False,False,42,,,,,
+What role does timing play in deciding to move a casualty or wait for emergency services?,"If you can, call 000 (or 112 from a mobile) now.
+
+If help is close and the environment is stable, it’s safer to wait. However, if delays threaten life (e.g., fire or structural collapse), immediate movement may be necessary. Constant reassessment is key.","Timing is critical in deciding whether to move a casualty or wait for emergency services. Early responders can provide critical care, such as CPR or defibrillation, before the casualty’s condition deteriorates. They can also help stabilize the casualty’s condition until professional medical help arrives.",False,False,False,44,,,,,
+How should movement be modified if the casualty has a suspected chest injury?,"If you can, call 000 (or 112 from a mobile) now.
+
+Keep the upper body slightly elevated if possible. Avoid pressure on the chest and drag slowly, ensuring the injured area is not compressed. Monitor for breathing difficulties and signs of shock.","If you can, call emergency services immediately. If the casualty is conscious, encourage shallow breathing and monitor them closely. If they are unconscious, place them in the lateral position and monitor their airway, breathing, and circulation. Do not move the casualty unless they are in immediate danger.",False,False,False,47,,,,,
+What should be done if dragging causes visible pain or distress in the casualty?,"If you can, call 000 (or 112 from a mobile) now.
+
+Stop immediately. Reassess the injury and the necessity of movement. If it's not safe to remain, try a gentler method or enlist help. Always communicate with the casualty to understand their tolerance level.","If you can, ask them to stop moving. If they are in pain, apply a cold compress to the area. If they are in distress, reassure them and encourage them to remain calm. If they are experiencing dizziness or fainting, help them lie down and elevate their legs if possible.",False,False,False,50,,,,,
+Can a scarf or belt be used to assist in supporting a casualty's limb during movement?,"If you can, call 000 (or 112 from a mobile) now.
+
+Yes, scarves or belts can act as slings or binders to immobilize limbs during transport. They reduce movement and discomfort, particularly useful for broken arms or dislocated joints.","Yes, a scarf or belt can be used to assist in supporting a casualty's limb during movement. A scarf can be tied around the wrist or neck to immobilize the limb, while a belt can be placed around the waist or chest to support the injured arm or leg. These items can be used to create a sling or splint, helping to reduce pain and prevent further injury.",False,False,False,68,,,,,
+What immediate first aid steps should be taken for a casualty who is unconscious but breathing?,"If you can, call 000 (or 112 from a mobile) now.
+
+If the casualty is unconscious but breathing, ensure their airway remains open. Gently tilt their head back and support the jaw to prevent obstruction. Avoid moving the person unless they are in immediate danger. Monitor their breathing and circulation until emergency help arrives.","If you can, check for responsiveness and breathing. If they are not present, begin CPR immediately. If they are responsive, place them in the recovery position and monitor their airway, breathing, and circulation.",False,False,False,33,,,,,
+How can you manage flammable risks at a road accident scene?,"If you can, call 000 (or 112 from a mobile) now.
+
+Identify any flammable substances such as petrol. Keep fire extinguishers ready if available. Ensure no one smokes or uses open flames near the scene. Secure the area to prevent ignition and inform emergency responders of the hazard upon their arrival.","If you can, stay clear of the scene. Do not approach the vehicles unless absolutely necessary. Use a blanket or tarp to cover the scene and prevent fire from spreading. Ensure that emergency services are called without delay.",False,False,False,38,,,,,
